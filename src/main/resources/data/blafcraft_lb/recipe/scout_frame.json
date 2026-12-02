@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "CIC",
+    "I I"
+  ],
+  "key": {
+    "G": {
+      "item": "blafcraft_lb:brass_gear"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "blafcraft_lb:scout_frame",
+    "count": 1
+  }
+}

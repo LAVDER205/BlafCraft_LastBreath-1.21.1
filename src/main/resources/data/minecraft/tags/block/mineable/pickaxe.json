@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "blafcraft_lb:purifier",
+    "blafcraft_lb:shaft_lift",
+    "blafcraft_lb:mana_vein",
+    "blafcraft_lb:mana_cluster",
+    "blafcraft_lb:bedrock_bloom",
+    "blafcraft_lb:bedrock_fissure",
+    "blafcraft_lb:steam_mill"
+  ]
+}

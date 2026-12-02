@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " GM",
+    " C "
+  ],
+  "key": {
+    "G": {
+      "item": "blafcraft_lb:brass_gear"
+    },
+    "M": {
+      "item": "blafcraft_lb:mana_crystal"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "id": "blafcraft_lb:puppet_link",
+    "count": 1
+  }
+}
