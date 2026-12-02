@@ -1,0 +1,6 @@
+{
+  "parent": "blafcraft_lb:block/purifier",
+  "textures": {
+    "tank": "blafcraft_lb:block/reservoir_lit"
+  }
+}

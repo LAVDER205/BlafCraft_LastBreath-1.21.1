@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "GCG",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "C": {
+      "item": "blafcraft_lb:mana_crystal"
+    }
+  },
+  "result": {
+    "id": "blafcraft_lb:breathing_mask",
+    "count": 1
+  }
+}

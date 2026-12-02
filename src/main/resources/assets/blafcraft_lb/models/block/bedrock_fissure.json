@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "blafcraft_lb:block/bedrock_fissure"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "blafcraft_lb:block/purifier"
+    },
+    "lit=true": {
+      "model": "blafcraft_lb:block/purifier_lit"
+    }
+  }
+}

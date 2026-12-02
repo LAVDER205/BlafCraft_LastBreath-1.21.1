@@ -26,6 +26,12 @@ sourceSets.main.resources {
     exclude("src/generated/**/.cache") // datagen cache files
 }
 
+// GameTest использует собственный мир; проверочные классы не входят в релизный JAR.
+if (providers.gradleProperty('expeditionTests').isPresent()) {
+    sourceSets.main.java.srcDir('src/gametest/java')
+    sourceSets.main.resources.srcDir('src/gametest/resources')
+}
+
 repositories {
     // Add here additional repositories if required by some of the dependencies below.
 }
@@ -69,6 +75,7 @@ neoForge {
         // The gametest system is also enabled by default for other run configs under the /test command.
         gameTestServer {
             type = "gameTestServer"
+            gameDirectory = layout.buildDirectory.dir('expedition-tests').get().asFile
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
 

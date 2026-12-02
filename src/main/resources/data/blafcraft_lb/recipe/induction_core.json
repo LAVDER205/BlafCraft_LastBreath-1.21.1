@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "GIG",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "blafcraft_lb:mana_crystal"
+    },
+    "G": {
+      "item": "blafcraft_lb:brass_gear"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "blafcraft_lb:induction_core",
+    "count": 1
+  }
+}

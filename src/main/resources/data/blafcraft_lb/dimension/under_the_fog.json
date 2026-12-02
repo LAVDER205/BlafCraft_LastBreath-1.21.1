@@ -1,0 +1,11 @@
+{
+  "type": "blafcraft_lb:under_the_fog",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "blafcraft_lb:fog_highlands"
+    }
+  }
+}
